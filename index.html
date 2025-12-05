@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Animação de subir suavemente */
+        @keyframes subirSuave {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Animação de descer suavemente */
+        @keyframes descerSuave {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Classes que vamos usar no JS */
+        .animar-entrada-zoom {
+            animation: subirSuave 0.6s ease-out forwards;
+        }
+
+        .animar-volta-galeria {
+            animation: descerSuave 0.6s ease-out forwards;
+        }
+    </style>
+
+    <title>O Cavalete</title>
+</head>
+
+<body class="font-serif min-h-screen flex flex-col text-[#3E2723]">
+    <header class="text-[#F4F1EA]">
+        <nav class="bg-[#5D4037] flex p-4">
+        <img src=".//cavalete.png" class="max-w-[300px] max-h-[300px]">
+        <div class="flex self-center space-x-13 pr-4 ml-auto text-2xl">
+            <h2><a href="index.html">Menu Principal</a></h2>
+            <h2><a href="sobre.html">Sobre</a></h2>
+            <h2><a href="contato.html">Contato</a></h2>
+        </div>
+        </nav>
+    </header>
+
+    <main class="bg-[#F4F1EA] flex-grow flex flex-col">
+        <h1 class="zoomsumir text-center text-5xl p-10">Galeria</h1>
+
+        <div class="zoomsumir relative max-w-xl mx-auto w-full">
+            <div class="absolute inset-y-0 ml-0 flex items-center pl-3">
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>            
+            <input type="text" id="pesquisa" placeholder="Pesquise por obras ou pintores" class="bg-white rounded-4xl block w-full border-spacing-5 p-2 pl-10">
+        </div>
+
+        <h2 class="zoomsumir text-center pt-25 text-2xl">Pesquisar por Período Artístico</h2>
+        <div id="filtros" class="zoomsumir inline-flex justify-center pt-6 space-x-10">
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Surrealismo</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Pós Impressionismo</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Cubismo</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Renascimento</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Romantismo</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Barroco</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Realismo</button>
+            <button class="buttonclick bg-[#D4AC0D] rounded-full p-3 tracking-wider transform transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 active:bg-[#BC5645] cursor-pointer">Expressionismo</button>
+       </div>
+
+        <div id="galeria" class="zoomsumir p-8 grid grid-cols-3 gap-8 mt-8"></div>
+
+        <div id="zoompic" class="hidden"></div>
+
+        <div id="0pintura" class="hidden flex-grow flex-col justify-center items-center text-center w-full">
+            <p class="font-bold text-4xl py-30">Não há nenhuma pintura/artista que possui o termo pesquisado!</p>
+        </div>
+
+    </main>
+
+    <footer class="bg-[#5D4037] text-sm py-5 text-center text-[#F4F1EA]">
+        <p>Site desenvolvido para a matéria de Linguagem de Script para Web<br><br>
+        Professor Responsável: Ernani Viriato Melo<br>
+        Aluno: Eduardo Borges Pereira<br>
+        Curso: Análise e Desenvolvimento de Sistemas<br>
+        Insituto Federal do Triângulo Mineiro - Campus Uberaba Parque Tecnológico
+        <br><br>
+        Copyright &copy 2025/2 - Todos os direitos reservados - O Cavalete</p>
+    </footer>
+<script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Animação de subir suavemente */
+        @keyframes subirSuave {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Animação de descer suavemente */
+        @keyframes descerSuave {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Classes que vamos usar no JS */
+        .animar-entrada-zoom {
+            animation: subirSuave 0.6s ease-out forwards;
+        }
+
+        .animar-volta-galeria {
+            animation: descerSuave 0.6s ease-out forwards;
+        }
+    </style>
+
+    <title>O Cavalete</title>
+</head>
+
+<body class="font-serif min-h-screen flex flex-col text-[#3E2723]">
+    <header class="text-[#F4F1EA]">
+        <nav class="bg-[#5D4037] flex p-4">
+        <img src="./cavalete.png" class="max-w-[300px] max-h-[300px]">
+        <div class="flex self-center space-x-13 pr-4 ml-auto text-2xl">
+            <h2><a href="index.html">Menu Principal</a></h2>
+            <h2><a href="sobre.html">Sobre</a></h2>
+            <h2><a href="contato.html">Contato</a></h2>
+        </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow flex justify-center items-center py-18">
+        
+        <div class="relative w-full max-w-4xl mx-4 border-2 border-[#5D4037] overflow-hidden rounded-xl  bg-[#F4F1EA]">
+            
+            <div class="relative z-10 p-10">
+                <h1 class="text-center text-5xl font-bold mb-4 text-[#5D4037]">Fale Conosco</h1>
+                <p class="text-center text-lg mb-10 text-gray-700 max-w-2xl mx-auto">
+                    Tem alguma sugestão de pintura? Encontrou algum erro? Ou quer apenas elogiar o nosso trabalho?
+                    Preencha o formulário abaixo que leremos com atenção!
+                </p>
+
+                <form id="formContato" class="bg-white/80 p-8 rounded-lg border border-[#5D4037] max-w-2xl mx-auto space-y-6">
+                    
+                    <div class="flex flex-col">
+                        <label for="nome" class="font-bold text-lg mb-2">Seu Nome:</label>
+                        <input type="text" id="nome" required placeholder="Ex: Vincent van Gogh" 
+                            class="p-3 rounded border border-gray-400 bg-white focus:outline-none focus:ring-2 focus:ring-[#5D4037] transition">
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="email" class="font-bold text-lg mb-2">Seu E-mail:</label>
+                        <input type="email" id="email" required placeholder="exemplo@email.com" 
+                            class="p-3 rounded border border-gray-400 bg-white focus:outline-none focus:ring-2 focus:ring-[#5D4037] transition">
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="assunto" class="font-bold text-lg mb-2">Motivo do contato:</label>
+                        <select id="assunto" class="p-3 rounded border border-gray-400 bg-white focus:outline-none focus:ring-2 focus:ring-[#5D4037] transition cursor-pointer">
+                            <option value="sugestao">Sugestão de Pintura</option>
+                            <option value="elogio">Elogio</option>
+                            <option value="critica">Crítica / Erro no site</option>
+                            <option value="outros">Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="mensagem" class="font-bold text-lg mb-2">Sua Mensagem:</label>
+                        <textarea id="mensagem" rows="5" required placeholder="Escreva aqui sua mensagem..." 
+                            class="p-3 rounded border border-gray-400 bg-white focus:outline-none focus:ring-2 focus:ring-[#5D4037] transition resize-none"></textarea>
+                    </div>
+
+                    <div class="text-center pt-4">
+                        <button type="submit" 
+                            class="px-10 py-3 bg-[#D4AC0D] font-bold text-lg rounded-lg uppercase tracking-wider 
+                            transform transition-all duration-300 
+                            hover:scale-105 hover:shadow-2xl 
+                            active:scale-95 active:bg-[#BC5645] cursor-pointer">
+                            Enviar Mensagem
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="bg-[#5D4037] text-sm py-5 text-center text-[#F4F1EA]">
+        <p>Site desenvolvido para a matéria de Linguagem de Script para Web<br><br>
+        Professor Responsável: Ernani Viriato Melo<br>
+        Aluno: Eduardo Borges Pereira<br>
+        Curso: Análise e Desenvolvimento de Sistemas<br>
+        Insituto Federal do Triângulo Mineiro - Campus Uberaba Parque Tecnológico
+        <br><br>
+        Copyright &copy 2025/2 - Todos os direitos reservados - O Cavalete</p>
+    </footer>
+<script src="./contato.js"></script>
+</body>
+</html>

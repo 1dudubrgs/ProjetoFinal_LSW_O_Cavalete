@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Animação de subir suavemente */
+        @keyframes subirSuave {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Animação de descer suavemente */
+        @keyframes descerSuave {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Classes que vamos usar no JS */
+        .animar-entrada-zoom {
+            animation: subirSuave 0.6s ease-out forwards;
+        }
+
+        .animar-volta-galeria {
+            animation: descerSuave 0.6s ease-out forwards;
+        }
+    </style>
+
+    <title>O Cavalete</title>
+</head>
+
+<body class="font-serif min-h-screen flex flex-col text-[#3E2723]">
+    <header class="text-[#F4F1EA]">
+        <nav class="bg-[#5D4037] flex p-4">
+        <img src="./cavalete.png" class="max-w-[300px] max-h-[300px]">
+        <div class="flex self-center space-x-13 pr-4 ml-auto text-2xl">
+            <h2><a href="index.html">Menu Principal</a></h2>
+            <h2><a href="sobre.html">Sobre</a></h2>
+            <h2><a href="contato.html">Contato</a></h2>
+        </div>
+        </nav>
+    </header>
+
+    <main class="bg-[#F4F1EA] flex-grow flex flex-col">
+       <div class="relative m-16 max-w-screen-2xl border-2 border-[#5D4037] overflow-hidden rounded-md mb-9">
+            <div class="absolute inset-0 bg-[url('./cavalete_bg.jpg')] bg-no-repeat bg-cover bg-center opacity-18"></div>
+                <div class="relative z-10">
+                    <h1 class="text-center py-8 text-4xl font-bold">O que é "O Cavalete?"</h1>
+                    <p class="px-8 pb-8 text-xl leading-relaxed text-justify">
+                        O Cavalete é um site focado em explicar pinturas, sejam elas famosas ou não. Seu criador teve a ideia para
+                        criar este site através de um trabalho proposto para a disciplina de Linguagem de Script para Web (LSW) da faculdade e, combinando
+                        seus estudos em JS aprendidos durante a matéria juntamente com HTML e CSS (Sendo que o CSS foi predominantemente feito por IA, já que
+                        o criador detesta CSS) juntamente com seus conhecimentos acumulados sobre algumas obras de arte que ele havia visualizado antes no You
+                        Tube e em fórums na internet, surgiu-se o "O Cavalete". O criador do site sempre achou fascinante o mundo da arte e, embora não tenha
+                        interesse de praticar algo relacionado a pintura ou a desenhos no geral, tem como um de seus hobbies procurar animações ou pinturas que
+                        muitas das vezes são desviadas do olhar público. Para ele, pinturas comunicam um mensagem crucial: Cada quadro te convida a enxergar
+                        o mundo de outra forma, te convida a pensar diferente e, ao mesmo tempo que isso causa um certo desconforto, também faz de nós uma espécie
+                        mais plural e integrada uns com os outros. Portanto, não é somente o aspecto de beleza que é impactante em uma pintura, todo o significado que
+                        um pintor insere em um quadro, ou então o significado que uma pintura tem para cada observante, é o que nos deixa mais próximos da arte, de 
+                        entender de fato que nossas ideias ou pensamentos não são os úncios e que cada pessoa tem sua singularidade.
+
+                        Se caso houver alguma sugestão de funcionalidade, houver uma crítica
+                        ao site ou se caso queira sugerir alguma pintura para a nossa galeria, basta entrar em contato conosco através da página de contato e
+                        enviar sua sugestão ou crítica por lá!
+                    </p>
+                </div>
+        </div>
+
+        <div class="relative m-16 max-w-screen-2xl border-2 border-[#5D4037] overflow-hidden rounded-md bg-[#5D4037] text-white mt-9">
+                <div class="relative z-10">
+                    <h1 class="text-center py-8 text-4xl font-bold">Quem é o criador?</h1>
+                    <p class="px-8 pb-8 text-xl leading-relaxed text-justify">
+                        Olá! Me chamo Eduardo, tenho 18 anos e no momento de produção deste site estou no segundo período de Análise e Desenvolvimento de sistemas.
+                        Sou um amante de jogos, computação, rpg, filosofia, psicologia e sou um
+                        apreciador do mundo da arte (embora não muito presente neste mundo kkkk) e gosto de refletir em como ela nos influência através de 
+                        suas inúmeras formas e, especialmente com as pinturas, gosto de fazer um exercício especial: Olhar para uma pintura e simplesmente entender
+                        como que ela interage comigo, ou então se há um contexto por trás, as vezes uma tragédia? As vezes um evento marcante? Ou então está mostrando
+                        um momento feliz? Isso varia de obra para obra. Com isso, quero transformar este exercício em um pequeno desafio: Em um mundo que estamos cada vez mais
+                        conectados e com praticamente 100% do nosso tempo preenchido com informações rápidas e fúteis que fazem um coquetel quimico em nosso cérebro e nos deixa
+                        cada vez mais limitados a pensar de forma crítica, que tal reservar nem que seja alguns minutos do seu dia para apreciar alguma obra de arte? Não precisa
+                        ser uma pintura claro, pode ser qualquer prática artistica que mais interage com você. Mas olha: Só você e a arte heim, nada de celular!
+                    </p>
+
+                    <div class="flex justify-center w-full pb-10">
+                        <img src="./eu.jpeg" class="max-w-[650px] max-h-[650px] rounded-lg">
+                    </div>
+                </div>
+        </div>
+    </main>
+    
+    <footer class="bg-[#5D4037] text-sm py-5 text-center text-[#F4F1EA]">
+        <p>Site desenvolvido para a matéria de Linguagem de Script para Web<br><br>
+        Professor Responsável: Ernani Viriato Melo<br>
+        Aluno: Eduardo Borges Pereira<br>
+        Curso: Análise e Desenvolvimento de Sistemas<br>
+        Insituto Federal do Triângulo Mineiro - Campus Uberaba Parque Tecnológico
+        <br><br>
+        Copyright &copy 2025/2 - Todos os direitos reservados - O Cavalete</p>
+    </footer>
+<script src="./main.js"></script>
+</body>
+</html>

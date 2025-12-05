@@ -1,0 +1,109 @@
+{
+"pinturas" : [
+    {
+        "titulo" : "Persistência da Memória", 
+        "autor" : "Salvador Dalí",
+        "período" : "Surrealismo",
+        "imagem" : "./memoria.webp",
+        "explicacao" : "Executada em 1931, no auge do movimento Surrealista, esta obra transcende a mera representação visual para se tornar um tratado filosófico sobre a relatividade do tempo. A paisagem ao fundo retrata os penhascos de Port Lligat, na Catalunha, terra natal de Dalí, servindo de âncora realista para um cenário de sonho. A imagem central dos relógios derretendo desafia a concepção newtoniana de um tempo fixo e linear, propondo uma temporalidade fluida, subjetiva e governada pelo inconsciente. Além dos relógios, observa-se um relógio fechado coberto de formigas, um símbolo recorrente na obra de Dalí para representar a decadência e a inevitabilidade da morte. A figura amorfa no centro, com longos cílios, é interpretada como um autorretrato do artista em estado de paralisia do sono, fundindo-se com a paisagem onírica onde a rigidez do mundo físico perde sua consistência."
+    },
+    {
+        "titulo" : "A Noite Estrelada", 
+        "autor" : "Van Gogh",
+        "período" : "Pós Impressionismo",
+        "imagem" : "./estrelada.webp",
+        "explicacao" : "Pintada em 1889, esta obra-prima do Pós-Impressionismo é um testemunho da intensa batalha interior de Van Gogh. Criada durante sua internação no hospício de Saint-Rémy-de-Provence, a tela rompe com a observação direta da natureza, privilegiando a expressão emocional através da técnica do impasto (camadas espessas de tinta). O céu não é uma representação atmosférica fiel, mas uma projeção da mente agitada do artista, com espirais de nebulosas e estrelas que explodem em halos de luz amarela. A pequena vila abaixo, com sua igreja de arquitetura curiosamente holandesa (reminiscência da terra natal do pintor), repousa em uma calma ordenada que contrasta com o caos celeste. O cipreste negro em primeiro plano, tradicionalmente associado ao luto e cemitérios, corta a composição verticalmente, servindo como um elo visual e simbólico entre a vida terrestre e a dimensão cósmica e espiritual."
+    },
+    {
+        "titulo" : "A Morte Rastejante", 
+        "autor" : "Zdzislaw Beksinski",
+        "período" : "Surrealismo",
+        "imagem" : "./morte.jpg",
+        "explicacao" : "Esta pintura enigmática, produzida na década de 1970 durante o chamado 'período fantástico' do artista, insere-se no contexto do Surrealismo Distópico. É imperativo notar que o título 'A Morte Rastejante' é uma convenção adotada pela comunidade de fãs, visto que Beksiński se recusava a nomear suas obras, acreditando que qualquer interpretação verbal limitaria a experiência visual. A composição apresenta uma criatura híbrida, com textura de osso corroído e membros aracnídeos, que se arrasta penosamente sobre uma cidade ou paisagem em ruínas. A paleta de cores, dominada por laranjas queimados e sombras profundas, evoca uma atmosfera pós-apocalíptica. A técnica de Beksiński, que utilizava tinta a óleo sobre painéis de madeira preparada, permitia um detalhamento minucioso da deterioração, criando o que ele descrevia como a vontade de 'fotografar sonhos', focando puramente na evocação de uma atmosfera de horror metafísico e isolamento, desprovida de simbolismos políticos ou sociais intencionais."
+    },
+    {
+        "titulo" : "Guernica", 
+        "autor" : "Pablo Picasso",
+        "período" : "Cubismo",
+        "imagem" : "./guernica.jpg",
+        "explicacao" : "Concebida em 1937 como resposta imediata ao bombardeio da cidade basca de Guernica durante a Guerra Civil Espanhola, esta obra monumental funde a geometria fragmentada do Cubismo com a distorção emotiva do Surrealismo. Picasso optou deliberadamente pela ausência de cor, utilizando uma paleta monocromática de preto, branco e cinza para conferir à pintura a gravidade de um documento jornalístico e evitar distrações sentimentais. A composição triangular centraliza o caos, onde figuras arquetípicas narram o sofrimento: o cavalo ferido, representando o povo vitimizado; o touro, símbolo da brutalidade (ou da resistência espanhola, segundo algumas leituras); e a mãe chorando com o filho morto, uma referência à Pietà. A lâmpada no topo, que em espanhol (bombilla) soa similar a bomba, sugere o olho técnico e frio da modernidade que observa — e causa — a destruição."
+    },
+    {
+        "titulo" : "O Nascimento de Vênus", 
+        "autor" : "Sandro Botticelli",
+        "período" : "Renascimento",
+        "imagem" : "./venus.jpg",
+        "explicacao" : "Datada de c. 1484–1486, esta obra é um dos pilares do Renascimento italiano (Quatrocentismo). Encomendada pela família Médici, a pintura marca uma ruptura cultural ao elevar a mitologia pagã ao patamar da arte sacra. Vênus, a deusa do amor, emerge da espuma do mar sobre uma concha, empurrada pelos ventos Zéfiro e Clóris em direção à costa, onde a Hora da Primavera a aguarda com um manto. A pose da deusa, conhecida como Venus Pudica, reflete a influência da escultura clássica. Diferente do realismo científico que surgiria depois com Da Vinci, Botticelli priorizou a linha e o contorno, criando uma beleza idealizada e quase bidimensional. A obra é impregnada de filosofia Neoplatônica, sugerindo que a contemplação da beleza física de Vênus era um meio de elevar a mente para a compreensão da beleza divina e espiritual."
+    },
+    {
+        "titulo" : "Saturno Devorando um Filho", 
+        "autor" : "Francisco Goya",
+        "período" : "Romantismo",
+        "imagem" : "./saturno.jpg",
+        "explicacao" : "Parte das famosas 'Pinturas Negras', esta obra foi executada entre 1819 e 1823, no fim da carreira de Goya, inserindo-se no Romantismo sombrio. Pintada originalmente no reboco da parede da sala de jantar do artista, a obra reflete o pessimismo de um homem surdo, doente e desiludido com as guerras napoleônicas e o absolutismo espanhol. A cena retrata o mito grego de Cronos, mas despido de qualquer heroísmo clássico. Ao contrário da versão de Rubens, o Saturno de Goya é uma figura bestial, emergindo das sombras, com o corpo contorcido e olhos arregalados em um frenesi de loucura e medo. A crueza da técnica e a violência gráfica simbolizam o tempo que tudo consome, a autodestruição da humanidade através da guerra ou o temor da própria mortalidade e insanidade do pintor."
+    },
+    {
+        "titulo" : "Caminhante Sobre o Mar de Névoa", 
+        "autor" : "David Friedrich",
+        "período" : "Romantismo",
+        "imagem" : "./nevoa.jpg",
+        "explicacao" : "Pintada em 1818, esta tela tornou-se a representação definitiva do Romantismo alemão. A composição utiliza o recurso da Rückenfigur (figura vista de costas), onde um homem elegante observa, do topo de um precipício, uma paisagem montanhosa coberta por neblina. Ao ocultar o rosto do protagonista, Friedrich convida o espectador a ocupar seu lugar e compartilhar de sua experiência. A obra encapsula o conceito estético do 'Sublime': a mistura de fascínio, reverência e terror diante da grandiosidade incomensurável da natureza. As rochas e a névoa não são apenas elementos geográficos, mas metáforas para a incerteza do futuro, a vastidão do divino e a insignificância do ser humano perante o universo, temas centrais para a intelectualidade da época."
+    },
+    {
+        "titulo" : "Os Amantes II", 
+        "autor" : "René Magritte",
+        "período" : "Surrealismo",
+        "imagem" : "./amantes.webp",
+        "explicacao" : "Criada em 1928, esta pintura é um ícone do Surrealismo e faz parte de uma série de quatro obras. É crucial analisá-la em conjunto com a sua antecessora (Os Amantes I), onde o casal aparece lado a lado, estático. Nesta versão mais famosa (Os Amantes II), Magritte captura o momento do beijo, mas frustra a intimidade ao envolver as cabeças das figuras em tecidos brancos. A técnica acadêmica e realista contrasta com a absurdidade da cena, evocando uma sensação de sufocamento e desconexão. A obra aborda a impossibilidade de conhecer verdadeiramente o outro, sugerindo que mesmo no ato mais íntimo, existem barreiras intransponíveis. Biograficamente, a imagem é frequentemente associada ao trauma do artista, cuja mãe cometeu suicídio por afogamento e foi recuperada com a camisola cobrindo o rosto, uma memória visual que assombrou a produção de Magritte."
+    },
+    {
+        "titulo" : "Natureza-morta com caveira e pena", 
+        "autor" : "Pieter Claesz",
+        "período" : "Barroco",
+        "imagem" : "./caveira.jpg",
+        "explicacao" : "Esta obra de 1628 é um exemplo magistral do gênero Vanitas, popular durante o Barroco e a Era de Ouro Holandesa. A pintura é um exercício filosófico sobre a transitoriedade da vida e a certeza da morte. Cada objeto é carregado de simbolismo moral: a caveira humana é o Memento Mori ('lembre-se que você vai morrer'); a pena de escrever e os livros sugerem que o conhecimento, a fama e a ciência são passageiros; o copo 'Roemer' vazio ou tombado indica uma vida que já se esvaiu. A paleta de cores sóbria e a iluminação dramática servem para focar a atenção do espectador na mensagem calvinista de que os prazeres mundanos são fúteis e que a única verdade duradoura é a espiritualidade e o fim inevitável da matéria."
+    },
+    {
+        "titulo" : "O Homem Desesperado", 
+        "autor" : "Gustave Courbet",
+        "período" : "Realismo",
+        "imagem" : "./homem.jpg",
+        "explicacao" : "Este autorretrato, pintado entre 1843 e 1845, marca um ponto de transição crucial na arte, antecipando o Realismo com uma carga psicológica intensa. Courbet rompe a 'quarta parede' ao encarar o espectador com olhos arregalados e expressão de pânico, arrancando os próprios cabelos. A iluminação chiaroscuro dramatiza a cena, focando na tensão muscular e na veracidade da emoção. Diferente dos retratos acadêmicos que buscavam dignificar o artista, Courbet se expõe em um momento de vulnerabilidade extrema. A obra é tanto um estudo técnico de expressão facial quanto um manifesto de que a arte deve retratar a verdade da condição humana, incluindo a ansiedade, o medo e a instabilidade mental, rejeitando a idealização romântica tradicional."
+    },
+    {
+        "titulo" : "O Grito", 
+        "autor" : "Edvard Munch",
+        "período" : "Expressionismo",
+        "imagem" : "./grito.jpg",
+        "explicacao" : "Executada em 1893, esta obra seminal do Expressionismo visualiza a angústia existencial do homem moderno. A inspiração veio de uma experiência pessoal de Munch em Oslo, onde, ao caminhar ao pôr do sol, sentiu um 'grito infinito atravessando a natureza'. A figura central, andrógina e com feições esqueléticas, não emite o grito, mas reage a ele, tapando os ouvidos em desespero. As linhas onduladas e a paleta de cores violentas (laranjas e azuis contrastantes) distorcem a paisagem, indicando que o ambiente está sendo moldado pela psique perturbada do sujeito. A solidão é enfatizada pelas duas figuras retas e alheias ao fundo, mostrando o isolamento total do indivíduo em seu sofrimento psicológico."
+    },
+    {
+        "titulo" : "Mona Lisa", 
+        "autor" : "Leonardo Da Vinci",
+        "período" : "Renascimento",
+        "imagem" : "./mona.jpg",
+        "explicacao" : "Iniciada por volta de 1503 e trabalhada até os últimos anos de vida do artista, esta pintura da Alta Renascença é a síntese do gênio de Leonardo. O retrato de Lisa Gherardini revoluciona a arte ocidental através do sfumato, uma técnica de sobreposição de camadas translúcidas de tinta que elimina contornos duros, criando uma modelagem suave e atmosférica, especialmente visível nos cantos da boca e dos olhos. A composição inova ao apresentar a modelo em meio corpo e voltada a três quartos, estabelecendo uma conexão psicológica direta com o observador. O fundo, uma paisagem imaginária de montanhas, águas e caminhos sinuosos, demonstra o domínio da perspectiva aérea e reforça a conexão harmônica entre a humanidade e a natureza, um ideal humanista da época."
+    },
+    {
+        "titulo" : "A Última Ceia", 
+        "autor" : "Leonardo Da Vinci",
+        "período" : "Renascimento",
+        "imagem" : "./ceia.jpg",
+        "explicacao" : "Esta obra monumental, realizada entre 1495 e 1498 durante a Alta Renascença, não é apenas um afresco religioso, mas um estudo psicológico profundo sobre a natureza humana. Localizada no refeitório de Santa Maria delle Grazie, em Milão, a pintura captura o momento exato após Jesus anunciar que um de seus apóstolos o trairia. Leonardo rompe com a tradição de isolar Judas, inserindo-o junto aos outros para criar uma narrativa de tensão e reações emocionais variadas, que vão do choque à raiva. A composição utiliza uma perspectiva linear matemática rigorosa, onde todas as linhas de fuga convergem para a cabeça de Cristo, enfatizando sua centralidade divina e terrena. Tecnicamente, Da Vinci arriscou ao não usar o método tradicional de buon fresco (pintura em gesso úmido), optando por uma técnica experimental a seco para permitir mais detalhes, o que, infelizmente, resultou na deterioração precoce da obra."
+    },
+    {
+        "titulo" : "Os Girassois", 
+        "autor" : "Van Gogh",
+        "período" : "Pós Impressionismo",
+        "imagem" : "./girassol.jpg",
+        "explicacao" : "Pintada em 1888, no auge do Pós-Impressionismo, esta tela faz parte de uma série célebre que Van Gogh produziu em Arles, no sul da França, com a intenção de decorar o quarto de seu amigo e colega Paul Gauguin na 'Casa Amarela'. A obra é uma exploração revolucionária da cor, onde o artista utiliza quase exclusivamente variações de amarelo — do ocre pálido ao cádmio vibrante — para criar luz e forma, provando que é possível gerar eloquência visual com uma única tonalidade. Longe de serem meras flores decorativas, os girassóis, em seus vários estágios de vida e murchamento, representam a gratidão e a vitalidade emocional do pintor. A aplicação da tinta é espessa e escultural, conferindo uma textura tátil que expressa a energia frenética e a devoção quase religiosa de Van Gogh pela natureza."
+    },
+    {
+        "titulo" : "O Filho do Homem", 
+        "autor" : "René Magritte",
+        "período" : "Surrealismo",
+        "imagem" : "./filho.jpg",
+        "explicacao" : "Datada de 1964, já numa fase tardia do Surrealismo, esta pintura é frequentemente interpretada como um autorretrato, embora o rosto do sujeito esteja obscurecido. A imagem apresenta um homem de chapéu-coco e sobretudo diante de um muro baixo e um mar agitado, com uma maçã verde flutuante cobrindo quase inteiramente sua face. Magritte explora aqui o conceito do 'visível oculto', provocando o desejo humano de ver o que está escondido atrás daquilo que é visível. A maçã, um símbolo recorrente de conhecimento e queda bíblica, nega a identidade do indivíduo moderno, tornando-o anônimo. O detalhe sutil do olho esquerdo do homem espiando pela borda da fruta sugere uma vigilância silenciosa, criando uma tensão perturbadora entre o espectador e a figura pintada"
+    }
+    ]
+}
